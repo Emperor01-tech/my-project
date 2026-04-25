@@ -14,7 +14,14 @@ function updateClock() {
     ap = 'PM'
     ampm.innerText = ap;
 }
+
+function checkTime(i) {
+  if (i < 10) {
+    i = "0" + i
+    return i
+  };
 }
+};
 setInterval(updateClock, 100);
 updateClock();
 

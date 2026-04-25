@@ -3,7 +3,7 @@
     box-sizing: border-box;
 }
 body {
-    background-image: url("/images/img.jpg");
+    background-image: url("images/img.jpg");
     background-size: cover;
     height: 100vh;
     background-repeat: none;
